@@ -1,1 +1,3 @@
 .venv/
+# Processed datasets
+data/processed/*.csv
