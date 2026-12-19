@@ -18,3 +18,30 @@ def predict_failure_risk(model, input_data, feature_columns):
     })
     
     return results
+
+
+if __name__ == "__main__":
+
+    from dataset import load_dataset, prepare_data
+
+    # Load and prepare data
+    df = load_dataset(
+        "data/processed/predictive_maintenance_features.csv"
+    )
+
+    _, x_test, _, _ = prepare_data(df)
+
+    # Load saved model
+    model, feature_columns = load_model(
+        "models/random_forest_model.joblib"
+    )
+
+    # Predict on five test records
+    results = predict_failure_risk(
+        model,
+        x_test.iloc[:5],
+        feature_columns
+    )
+
+    print("Prediction Results:")
+    print(results)
