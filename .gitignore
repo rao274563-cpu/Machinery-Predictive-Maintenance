@@ -1,3 +1,5 @@
 .venv/
 # Processed datasets
 data/processed/*.csv
+__pycache__/
+*.py[cod]
