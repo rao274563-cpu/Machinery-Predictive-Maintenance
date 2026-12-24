@@ -1,6 +1,7 @@
 .venv/
 # Processed datasets
 data/processed/*.csv
+!data/processed/predictive_maintenance_sample.csv
 __pycache__/
 *.py[cod]
 mlruns/

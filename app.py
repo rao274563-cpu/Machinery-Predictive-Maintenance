@@ -387,7 +387,7 @@ elif selected_page == "✨ Predictive Model":
 
     DATA_PATH = (
         BASE_DIR / "data" / "processed" /
-        "predictive_maintenance_features.csv"
+        "predictive_maintenance_sample.csv"
     )
 
     MODEL_PATH = BASE_DIR / "models" / "random_forest_model.joblib"
