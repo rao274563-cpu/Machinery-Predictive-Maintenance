@@ -9,7 +9,7 @@ Unexpected machinery failures can cause production downtime, increased maintenan
 This project uses machine learning to analyse machine sensor readings, maintenance history, and historical failure records to identify potential failures before they occur.
 
 ## Live Application
-- App: [Click](https://machinery-predictive-maintenance-skr.streamlit.app/)
+[Click](https://machinery-predictive-maintenance-skr.streamlit.app/)
 
 ## Project Objectives
 
