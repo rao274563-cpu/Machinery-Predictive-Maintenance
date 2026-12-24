@@ -136,21 +136,31 @@ streamlit run app.py
 
 <img width="1575" height="886" alt="Screenshot 2026-12-24 203334" src="https://github.com/user-attachments/assets/af1be21f-9e5f-447e-857c-bc1e72898abd" />
 
+
+
 - **Data Explorer:** Explore machine information and historical telemetry.
 
 <img width="1655" height="891" alt="Screenshot 2026-12-24 203408" src="https://github.com/user-attachments/assets/a045e2ed-c6c7-4c18-a8dd-3cd77f10056b" />
+
+
 
 - **EDA:** Visualise sensor distributions and failure patterns.
 
 <img width="1587" height="887" alt="image" src="https://github.com/user-attachments/assets/1cddbb4d-7153-4368-a012-55ad87639727" />
 
+
+
 - **Predictive Model:** Select a machine and timestamp to estimate its next 24-hour failure risk.
 
 <img width="1588" height="853" alt="Screenshot 2026-12-24 210546" src="https://github.com/user-attachments/assets/10ec1499-628d-4590-9411-f2d2573257b8" />
 
+
+
 - **About:** Project information and author details.
 
 <img width="1653" height="887" alt="Screenshot 2026-12-24 210632" src="https://github.com/user-attachments/assets/15fbbea2-13d2-4b1c-9fe9-ce26a176fd8a" />
+
+
 
 ## Author
 
